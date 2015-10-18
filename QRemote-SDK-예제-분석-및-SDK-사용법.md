@@ -43,7 +43,9 @@ IRBlaster 객체의 sendIR(new IRAction(mDeviceId, mFunctionID) 메소드를 활
 
 #### 4. IRData를 학습하고 활용하기
 
-* 이 기능은 LG 스마트폰에서만 가능합니다 / 해커톤에 필수적인 내용은 아닐수도 있습니다
+* 이 기능은 LG 스마트폰에서만 가능합니다
+* 기능을 활용하게 된다면 예제의 LearnTestDialogFragment를 그대로 사용하는것도 좋을 것 같습니다 [링크](https://github.com/GDG-SSU/remote_on_wear/blob/develop/QRemote_SDK_sample/app/src/main/java/com/lge/qremotesdk/sample/LearnTestDialogFragment.java)
+* 해커톤에 필수적인 내용은 아닐수도 있습니다
 
 LG 스마트폰을 TV 리모콘이나 에어컨 리모콘과 4인치정도의 거리를 두고 해당 리모콘이 하는 기능을 QRemote SDK를 활용하여 학습하는 것이 가능합니다.
 

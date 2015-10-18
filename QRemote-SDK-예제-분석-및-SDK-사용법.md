@@ -41,7 +41,10 @@ QRemote SDK는 SDK가 컨트롤 할 수 있는 LG가전 기기들에 대한 최�
 
 IRBlaster 객체의 sendIR(new IRAction(mDeviceId, mFunctionID) 메소드를 활용하면 해당 기능을 IR로 쓸 수있게 되는데, 여기에 들어가는 mDeviceId,와 mFunctionID는 getDevices()를 통해 얻은 Device 객체를 통해 본 데이터에 접근이 가능합니다.
 
-#### 4. IRData를 학습하고 활용하기 (* 이 기능은 LG 스마트폰에서만 가능합니다)
+#### 4. IRData를 학습하고 활용하기
+
+* 이 기능은 LG 스마트폰에서만 가능합니다 / 해커톤에 필수적인 내용은 아닐수도 있습니다
+
 LG 스마트폰을 TV 리모콘이나 에어컨 리모콘과 4인치정도의 거리를 두고 해당 리모콘이 하는 기능을 QRemote SDK를 활용하여 학습하는 것이 가능합니다.
 
 ![Instructions for IR learning](http://developer.lgmobile.com/MOBILE_HELP/topic/lge.mobilesdk.LGQRemote.api/ImagesExt/image13_35.jpg)

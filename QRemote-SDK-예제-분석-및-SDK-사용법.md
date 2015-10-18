@@ -22,6 +22,7 @@ IR을 통해 장치의 전원을 켜거나, 볼륨을 조절하거나 하는 신
 QRemote SDK는 SDK가 컨트롤 할 수 있는 LG가전 기기들에 대한 최신 정보 리스트과 해당 기기가 처리 할 수 있는 기능들에 대한 정보를 내부 데이터베이스에 저장하고 있습니다. 개발자는 LG QRemote SDK를 통해 컨트롤 할 가전을 추가하고 해당 가전에 대한 데이터를 내부 데이터베이스를 통해 가져오는 방법을 두 가지 형태로 선택 할 수 있습니다.
 
 첫번째로, 개발자는 IRBlaster의 addDevice() 메소드를 통해 유저가 직접 자신의 컨트롤 할 LG가전을 추가하는 UI의 화면을 Intent를 이용해 띄울 수 있습니다.
+
 ![Screen for adding a device](http://developer.lgmobile.com/MOBILE_HELP/topic/lge.mobilesdk.LGQRemote.api/ImagesExt/image13_12.jpg)
 
 위 화면을 통해 유저가 가전을 선택하여 해당 가전을 컨트롤 할 수 있도록 할 수 있습니다. 뿐만 아니라 addTvDevice() 혹은 addStbDevice() 와 같은 메소드로 유저가 특정 카테고리의 가전 중에서 선택하게끔 할 수 있습니다.

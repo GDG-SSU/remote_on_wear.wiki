@@ -15,19 +15,19 @@ IR을 통해 장치의 전원을 켜거나, 볼륨을 조절하거나 하는 신
 
 그리고 IRBlaster 객체가 LG스마트폰에 기본적으로 내장되어있는 IRService와 통신하기위해서는 getIRBlaster()에 인자로 들어가는 IRBlasterCallBack을 활용합니다. IRBlasterCallBack을 이용해 다뤄줘야할 처리는 [QRemoteSDK_Sample Activity의 176번째 줄부터 시작되는 코드를 살펴보시면 됩니다.](https://github.com/GDG-SSU/remote_on_wear/blob/develop/QRemote_SDK_sample/app/src/main/java/com/lge/qremotesdk/sample/QRemoteSDK_Sample.java)
 
-잊지말아야할 것이 있습니다. 더이상 IR관련한 액션을 유저가 하지 않을 상황이라고 판단되면, 애플리케이션과 IRService가 지속적으로 커뮤니케이션하여 배터리 리소스를 잡아먹는 일을 발생시키지 않기위해 IRBlaster의 close() 메소드를 활용하여 동작을 멈춰주어야 합니다.
+잊지말아야할 것이 있습니다. 더이상 IR관련한 액션을 유저가 하지 않을 상황이라고 판단되면, 애플리케이션과 IRService가 지속적으로 커뮤니케이션하여 배터리 리소스를 잡아먹는 일을 발생시키지 않기위해 IRBlaster의 close()를 활용하여 동작을 멈춰주어야 합니다.
 대표적인 활용 예로써는 Activity의 OnStop()에서 mIRblaster.close()를 처리해주는 예를 들 수 있습니다.
 
 #### 2. 컨트롤 할 LG가전을 추가하기
 QRemote SDK는 SDK가 컨트롤 할 수 있는 LG가전 기기들에 대한 최신 정보 리스트과 해당 기기가 처리 할 수 있는 기능들에 대한 정보를 내부 데이터베이스에 저장하고 있습니다. 개발자는 LG QRemote SDK를 통해 컨트롤 할 가전을 추가하고 해당 가전에 대한 데이터를 내부 데이터베이스를 통해 가져오는 방법을 두 가지 형태로 선택 할 수 있습니다.
 
-첫번째로, 개발자는 IRBlaster의 addDevice() 메소드를 통해 유저가 직접 자신의 컨트롤 할 LG가전을 추가하는 UI의 화면을 Intent를 이용해 띄울 수 있습니다.
+첫번째로, 개발자는 IRBlaster의 addDevice()를 통해 유저가 직접 자신의 컨트롤 할 LG가전을 추가하는 UI의 화면을 Intent를 이용해 띄울 수 있습니다.
 
 ![Screen for adding a device](http://developer.lgmobile.com/MOBILE_HELP/topic/lge.mobilesdk.LGQRemote.api/ImagesExt/image13_12.jpg)
 
-위 화면을 통해 유저가 가전을 선택하여 해당 가전을 컨트롤 할 수 있도록 할 수 있습니다. 뿐만 아니라 addTvDevice() 혹은 addStbDevice() 와 같은 메소드로 유저가 특정 카테고리의 가전 중에서 선택하게끔 할 수 있습니다.
+위 화면을 통해 유저가 가전을 선택하여 해당 가전을 컨트롤 할 수 있도록 할 수 있습니다. 뿐만 아니라 addTvDevice() 혹은 addStbDevice()로 유저가 특정 카테고리의 가전 중에서 선택하게끔 할 수 있습니다.
 
-두번째로, 개발자는 IRBlaster의 addDeviceDefaultRoom() 메소드를 통해 유저가 현재 있는 공간에 존재하는 LG가전들을 등록 할 수 있습니다. (정확하지 않습니다.)
+두번째로, 개발자는 IRBlaster의 addDeviceDefaultRoom()를 통해 유저가 현재 있는 공간에 존재하는 LG가전들을 등록 할 수 있습니다. (*정확하지 않습니다)
 
 등록 된 LG가전을 등록해제하는 법도 있습니다. 하지만 해커톤에서 본 기능을 활용할 가능성은 크지 않으니 직접 SDK문서를 보는 것을 추천드립니다.
 

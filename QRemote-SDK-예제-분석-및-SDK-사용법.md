@@ -46,7 +46,7 @@ LG 스마트폰을 TV 리모콘이나 에어컨 리모콘과 4인치정도의 �
 
 ![Instructions for IR learning](http://developer.lgmobile.com/MOBILE_HELP/topic/lge.mobilesdk.LGQRemote.api/ImagesExt/image13_35.jpg)
 
-IRBlaster의 startIrLearning() 메소드를 통해 학습을 시작 할 수 있으며, 학습과 관련한 결과를 처리하는 콜백 클래스인 IRBlasterCallback 인터페이스를 이용하여 learnIRCompleted(int status)와 같은 이벤트를 처리 할 수 있습니다.
+IRBlaster의 startIrLearning() 메소드를 통해 학습을 시작 할 수 있으며, IRBlasterCallback 인터페이스를 이용하여 learnIRCompleted(int status) 이벤트를 처리 할 수 있습니다.
 
 학습 된 기능을 IRBlaster 객체의 addLearnedIrFunction(deviceId, learnedFunctionName) 메소드를 이용하여 기능의 ID값을 생성 할 수 있습니다. 그리고 생성된 기능의 ID값을 IRBlaster의 sendIR(new IRAction(deviceId, learnedFunctionId, sendformillisecond)) 메소드의 인자로 담아 IR Action을 수행하여 기능을 다룰 수 있습니다.
 

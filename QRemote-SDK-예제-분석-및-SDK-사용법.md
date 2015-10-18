@@ -1,3 +1,5 @@
+####본 문서는 [QRemote 예제](https://github.com/GDG-SSU/remote_on_wear/tree/develop/QRemote_SDK_sample)와 [LG QRemote SDK 개발자 문서](http://developer.lge.com/resource/mobile/RetrieveDocDevLibrary.dev)를 보고 알게 된 개발에 필요한 지식을 적어 놓았습니다.
+
 현재(2015년 10월 18일 기준) QRemoteSDK를 이용하여 컨트롤 가능한 디바이스는 다음과 같습니다.
 - TV (TV)
 - 셋톱박스 (STB)
